@@ -1,1 +1,7 @@
-{ "name": "prompt-frame", "version": "0.1.0", "description": "Draw a thin colored frame around your own past prompts in the transcript" }
+{
+  "name": "prompt-frame",
+  "version": "0.1.0",
+  "description": "Draw a thin colored frame around your own past prompts in the transcript",
+  "author": { "name": "yusekiya" },
+  "license": "MIT"
+}

@@ -46,3 +46,7 @@ A theme key follows the current theme; a raw color stays the same in every theme
 ## Requirements
 
 Claude Code with mods support (tested on v2.1.332, terminal).
+
+## License
+
+[MIT](LICENSE)

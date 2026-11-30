@@ -1,0 +1,6 @@
+{
+  "name": "prompt-frame",
+  "owner": { "name": "yusekiya" },
+  "description": "A Claude Code mod that frames your own past prompts in the transcript",
+  "plugins": [{ "name": "prompt-frame", "source": "./" }]
+}

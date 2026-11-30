@@ -36,7 +36,7 @@ The frame is on by default: `single` style, `professionalBlue` color.
 | `/prompt-frame off` | No frame |
 | `/prompt-frame color <value>` | Frame color: a theme key (`professionalBlue`, `suggestion`, `permission`, `success`, `warning`, `error`, `planMode`, `ide`, `bashBorder`, `claude`, `subtle`, `inactive`), `#rrggbb`, `rgb(r,g,b)`, `ansi256(n)` or `ansi:<name>` |
 
-A theme key follows the current theme; a raw color stays the same in every theme. Choices made with the command last for the session.
+A theme key follows the current theme; a raw color stays the same in every theme. Both settings are also rows in `/config`, and choices made with the command are saved there, so they carry over to later sessions.
 
 ## Limitations
 

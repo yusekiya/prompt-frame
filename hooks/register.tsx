@@ -2,7 +2,7 @@ import type { Hook, Register } from 'claude-code'
 
 type Api = Parameters<Hook<'command.run'>>[0]
 
-const STYLES = ['round', 'single', 'dashed', 'quote'] as const
+const STYLES = ['round', 'single', 'bold', 'dashed', 'quote'] as const
 type Style = (typeof STYLES)[number] | 'off'
 
 const THEME_COLORS = [
@@ -14,7 +14,7 @@ const RAW_COLOR = /^(#[0-9a-fA-F]{6}|#[0-9a-fA-F]{3}|rgb\(\s?\d{1,3},\s?\d{1,3},
 const OWN_ORIGINS = new Set(['composer', 'bridge'])
 
 const USAGE =
-  'usage: /prompt-frame [round|single|dashed|quote|off] | /prompt-frame color <theme key | #rrggbb | rgb(r,g,b) | ansi256(n) | ansi:name>\n' +
+  'usage: /prompt-frame [round|single|bold|dashed|quote|off] | /prompt-frame color <theme key | #rrggbb | rgb(r,g,b) | ansi256(n) | ansi:name>\n' +
   `theme keys: ${THEME_COLORS.join(', ')}`
 
 const isStyle = (v: unknown): v is Style =>
@@ -31,8 +31,8 @@ export const register: Register = (on, options) => {
   on('session.start', async ($, e, next) => {
     await $.command.register({
       name: 'prompt-frame',
-      description: 'Frame around your past prompts: style (round, single, dashed, quote, off) or color',
-      argumentHint: '[round|single|dashed|quote|off] | color <value>',
+      description: 'Frame around your past prompts: style (round, single, bold, dashed, quote, off) or color',
+      argumentHint: '[round|single|bold|dashed|quote|off] | color <value>',
     })
 
     return next(e)

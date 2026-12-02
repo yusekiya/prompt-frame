@@ -1,6 +1,6 @@
 # prompt-frame
 
-A Claude Code mod that draws a thin colored frame around your own past prompts in the transcript, so they stand apart from Claude's replies at a glance.
+A Claude Code mod that draws a colored frame around your own past prompts in the transcript, so they stand apart from Claude's replies at a glance.
 
 Only prompts you sent (typed at the prompt, or through Remote Control) are framed. Background task notifications and messages from other agents or sessions keep their usual look.
 
@@ -31,6 +31,7 @@ The frame is on by default: `single` style, `professionalBlue` color.
 | `/prompt-frame` | Show the current style and color |
 | `/prompt-frame single` | Square thin lines (default) |
 | `/prompt-frame round` | Rounded thin lines |
+| `/prompt-frame bold` | Square heavy lines |
 | `/prompt-frame dashed` | Dashed lines |
 | `/prompt-frame quote` | A bar on the left side only |
 | `/prompt-frame off` | No frame |

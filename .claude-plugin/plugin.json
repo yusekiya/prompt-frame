@@ -1,16 +1,16 @@
 {
   "name": "prompt-frame",
-  "version": "0.2.0",
-  "description": "Draw a thin colored frame around your own past prompts in the transcript",
+  "version": "0.3.0",
+  "description": "Draw a colored frame around your own past prompts in the transcript",
   "author": { "name": "yusekiya" },
   "license": "MIT",
   "userConfig": {
     "style": {
       "type": "string",
       "title": "Frame style",
-      "description": "Frame around your past prompts: single, round, dashed, quote or off",
+      "description": "Frame around your past prompts: single, round, bold, dashed, quote or off",
       "default": "single",
-      "options": ["single", "round", "dashed", "quote", "off"]
+      "options": ["single", "round", "bold", "dashed", "quote", "off"]
     },
     "color": {
       "type": "string",
